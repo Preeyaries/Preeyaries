@@ -51,8 +51,7 @@ HTML, CSS, JavaScript
 </p>
  Contribution graph
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Preeyaries&theme=tokyo-night&hide_border=true&radius=10" alt="Contribution graph" />
-</p>
+  <img src="https://ghchart.rshah.org/58A6FF/Preeyaries" alt="Contribution graph" width="100%" /></p>
  Random dev quote
 <p align="center">
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
