@@ -51,7 +51,8 @@ HTML, CSS, JavaScript
 </p>
  Contribution graph
 <p align="center">
-  <img src="https://ghchart.rshah.org/58A6FF/Preeyaries" alt="Contribution graph" width="100%" /></p>
+<img src="./activity-graph.svg" alt="Contributions over the last 31 days" width="100%" />
+</p>
  Random dev quote
 <p align="center">
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
