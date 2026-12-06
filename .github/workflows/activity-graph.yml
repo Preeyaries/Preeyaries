@@ -2,8 +2,8 @@ name: Update activity graph
 
 on:
   schedule:
-    - cron: "17 14 * * *"   # once a day
-  workflow_dispatch:          # lets you run it by hand from the Actions tab
+    - cron: "17 14 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
